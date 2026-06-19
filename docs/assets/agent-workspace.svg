@@ -1,0 +1,71 @@
+<svg width="1200" height="660" viewBox="0 0 1200 660" xmlns="http://www.w3.org/2000/svg" font-family="'Noto Sans JP','Hiragino Sans',-apple-system,Segoe UI,sans-serif">
+  <defs>
+    <linearGradient id="bl2" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#3b82f6"/><stop offset="1" stop-color="#6366f1"/></linearGradient>
+  </defs>
+  <rect width="1200" height="660" fill="#f3f5fa"/>
+
+  <!-- header -->
+  <text x="40" y="46" fill="#11182a" font-size="22" font-weight="700">商品改善エージェント</text>
+  <text x="40" y="68" fill="#6b7488" font-size="13">売れ筋・死に筋・在庫を診断し品揃えを最適化</text>
+
+  <!-- intro card -->
+  <g transform="translate(40,86)">
+    <rect width="780" height="92" rx="16" fill="#fff" stroke="#e6e9f2"/>
+    <rect x="20" y="20" width="52" height="52" rx="15" fill="url(#bl2)"/>
+    <text x="92" y="40" fill="#4b5566" font-size="12.5">商品ごとの販売数・閲覧数・転換率・在庫・粗利を分析し、</text>
+    <text x="92" y="60" fill="#4b5566" font-size="12.5">価格・在庫・商品ページ改善の提案とリライト案を生成します。</text>
+  </g>
+
+  <!-- run control -->
+  <g transform="translate(40,194)">
+    <rect width="780" height="78" rx="16" fill="#fff" stroke="#e6e9f2"/>
+    <text x="20" y="30" fill="#6b7488" font-size="11">対象店舗</text>
+    <rect x="20" y="38" width="430" height="28" rx="9" fill="#fff" stroke="#e6e9f2"/><text x="34" y="57" fill="#1f2937" font-size="12">テックギア Amazon店（amazon）</text>
+    <rect x="600" y="36" width="160" height="34" rx="11" fill="url(#bl2)"/><text x="650" y="58" fill="#fff" font-size="13" font-weight="700">&#9654;&#160;分析を実行</text>
+  </g>
+
+  <!-- summary result -->
+  <g transform="translate(40,288)">
+    <rect width="780" height="86" rx="16" fill="#fff" stroke="#e6e9f2"/>
+    <text x="20" y="30" fill="#11182a" font-size="13" font-weight="700">エグゼクティブサマリー</text>
+    <rect x="630" y="16" width="130" height="20" rx="10" fill="#f1f5f9"/><text x="644" y="30" fill="#64748b" font-size="9.5">Claude (Opus 4.8)</text>
+    <text x="20" y="56" fill="#374151" font-size="12">主力は「ワイヤレスイヤホン NoiseFree Pro」。改善優先は「USB-C 7in1 ハブ」。</text>
+    <text x="20" y="74" fill="#374151" font-size="12">在庫アラート1件への即時対応が必要です。</text>
+  </g>
+
+  <!-- findings -->
+  <g transform="translate(40,390)">
+    <rect width="780" height="118" rx="16" fill="#fff" stroke="#e6e9f2"/>
+    <text x="20" y="30" fill="#11182a" font-size="13" font-weight="700">&#128161; 主要な所見</text>
+    <g transform="translate(16,44)">
+      <rect width="748" height="30" rx="9" fill="#f7f9fd"/><text x="14" y="20" fill="#1f2937" font-size="11.5" font-weight="600">要改善: USB-C 7in1 ハブ</text><rect x="640" y="6" width="44" height="18" rx="9" fill="#ecfdf5"/><text x="650" y="19" fill="#059669" font-size="9.5">機会</text><rect x="690" y="6" width="44" height="18" rx="9" fill="#f1f5f9"/><text x="697" y="19" fill="#475569" font-size="9.5">CVR 1.8%</text>
+      <g transform="translate(0,38)"><rect width="748" height="30" rx="9" fill="#fff5f5"/><text x="14" y="20" fill="#1f2937" font-size="11.5" font-weight="600">在庫アラート: USB-C 7in1 ハブ</text><rect x="660" y="6" width="44" height="18" rx="9" fill="#fef2f2"/><text x="672" y="19" fill="#dc2626" font-size="9.5">緊急</text><rect x="710" y="6" width="24" height="18" rx="9" fill="#f1f5f9"/></g>
+    </g>
+  </g>
+
+  <!-- recommendations -->
+  <g transform="translate(40,524)">
+    <rect width="780" height="110" rx="16" fill="#fff" stroke="#e6e9f2"/>
+    <text x="20" y="30" fill="#11182a" font-size="13" font-weight="700">&#9989; 推奨アクション</text>
+    <g transform="translate(16,42)">
+      <rect width="748" height="26" rx="8" fill="#f7f9fd"/><circle cx="22" cy="13" r="9" fill="#eef1fe"/><text x="18" y="17" fill="#4f6bed" font-size="11" font-weight="700">1</text><text x="42" y="17" fill="#1f2937" font-size="11.5">「USB-C 7in1 ハブ」の商品説明・画像をリニューアル</text><rect x="560" y="3" width="50" height="20" rx="6" fill="#eef2ff"/><text x="570" y="17" fill="#4338ca" font-size="9.5">効果 高</text><rect x="616" y="3" width="50" height="20" rx="6" fill="#f1f5f9"/><text x="628" y="17" fill="#475569" font-size="9.5">工数 中</text>
+      <g transform="translate(0,34)"><rect width="748" height="26" rx="8" fill="#f7f9fd"/><circle cx="22" cy="13" r="9" fill="#eef1fe"/><text x="18" y="17" fill="#4f6bed" font-size="11" font-weight="700">2</text><text x="42" y="17" fill="#1f2937" font-size="11.5">「USB-C 7in1 ハブ」を即時発注（欠品回避）</text><rect x="560" y="3" width="50" height="20" rx="6" fill="#eef2ff"/><text x="570" y="17" fill="#4338ca" font-size="9.5">効果 高</text><rect x="616" y="3" width="50" height="20" rx="6" fill="#f1f5f9"/><text x="628" y="17" fill="#475569" font-size="9.5">工数 低</text></g>
+    </g>
+  </g>
+
+  <!-- chat panel -->
+  <g transform="translate(840,86)">
+    <rect width="320" height="548" rx="16" fill="#fff" stroke="#e6e9f2"/>
+    <text x="20" y="32" fill="#11182a" font-size="13" font-weight="700">商品改善エージェントに質問</text>
+    <text x="20" y="50" fill="#94a3b8" font-size="10.5">店舗データを踏まえて対話できます</text>
+    <line x1="0" y1="64" x2="320" y2="64" stroke="#eef1f7"/>
+
+    <!-- user bubble -->
+    <g transform="translate(80,86)"><rect width="220" height="34" rx="14" fill="#4f6bed"/><text x="16" y="22" fill="#fff" font-size="11.5">改善すべき商品はどれ？</text></g>
+    <!-- assistant bubble -->
+    <g transform="translate(16,132)"><rect width="270" height="96" rx="14" fill="#f1f5f9"/><text x="14" y="24" fill="#334155" font-size="11.5">「USB-C 7in1 ハブ」が最優先です。</text><text x="14" y="44" fill="#334155" font-size="11.5">閲覧数は多いのにCVRが1.8%と低く、</text><text x="14" y="64" fill="#334155" font-size="11.5">商品ページ改善で大きな伸びしろが</text><text x="14" y="84" fill="#334155" font-size="11.5">あります。リライト案を生成します。</text></g>
+
+    <!-- input -->
+    <g transform="translate(16,492)"><rect width="232" height="40" rx="12" fill="#fff" stroke="#e6e9f2"/><text x="16" y="25" fill="#94a3b8" font-size="11.5">メッセージを入力...</text><rect x="244" width="40" height="40" rx="12" fill="#4f6bed"/><text x="258" y="26" fill="#fff" font-size="14">&#10148;</text></g>
+  </g>
+</svg>
