@@ -423,6 +423,16 @@ UI・ルーティングは定義から自動的に生成されます。
 
 ---
 
+## 👤 作者 / Contributors
+
+| 作者 | 連絡先 |
+|---|---|
+| **aoi1026** | fire.flowcarry111@gmail.com |
+
+すべてのコミットは **aoi1026 &lt;fire.flowcarry111@gmail.com&gt;** によって作成されています。
+
+---
+
 ## 📄 ライセンス / 著作権
 
 **© 2026 aoi-webstudio. All rights reserved.**

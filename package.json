@@ -3,6 +3,11 @@
   "version": "0.1.0",
   "private": true,
   "description": "複数ECサイトのデータを収集し、専門AIエージェントが分析・改善提案・コンテンツ作成を行う運営自動化プラットフォーム",
+  "author": "aoi1026 <fire.flowcarry111@gmail.com>",
+  "contributors": [
+    "aoi1026 <fire.flowcarry111@gmail.com>"
+  ],
+  "license": "UNLICENSED",
   "scripts": {
     "dev": "next dev",
     "build": "next build",
