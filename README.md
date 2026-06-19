@@ -423,10 +423,13 @@ UI・ルーティングは定義から自動的に生成されます。
 
 ---
 
-## 📄 ライセンス
+## 📄 ライセンス / 著作権
 
-MIT License. 社内利用・クライアント向けSaaS展開のいずれにも利用できます。
+**© 2026 aoi-webstudio. All rights reserved.**
+
+本プロジェクトの著作権は **aoi-webstudio** に単独で帰属します。
+aoi-webstudio の書面による事前の許諾なく、本ソフトウェアおよび関連資料の複製・改変・再配布・商用利用を行うことを禁止します。
 
 <div align="center">
-<sub>Built with Next.js · React · TypeScript · Tailwind CSS · Claude Opus 4.8</sub>
+<sub>© 2026 aoi-webstudio — Built with Next.js · React · TypeScript · Tailwind CSS · Claude Opus 4.8</sub>
 </div>
